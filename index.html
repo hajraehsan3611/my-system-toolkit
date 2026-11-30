@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My System Toolkit</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">⚙ My System Toolkit</div>
+        <span class="status">● All Systems Ready</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="tag">YOUR EVERYDAY DIGITAL COMPANION</p>
+            <h1>Small Tools. <span>Big Convenience.</span></h1>
+            <p>Useful tools to make your everyday computer tasks easier.</p>
+            <div class="features">
+                ✦ Free to Use &nbsp;&nbsp; ✦ No Installation &nbsp;&nbsp; ✦ Easy to Use
+            </div>
+        </section>
+
+        <section class="overview">
+            <h2>System Overview</h2>
+            <div class="info-grid">
+                <div class="info">
+                    <span>📅</span>
+                    <small>Today's Date</small>
+                    <strong id="date">Loading...</strong>
+                </div>
+                <div class="info">
+                    <span>🕒</span>
+                    <small>Current Time</small>
+                    <strong id="time">Loading...</strong>
+                </div>
+                <div class="info">
+                    <span>🖥️</span>
+                    <small>Screen Size</small>
+                    <strong id="screen">Loading...</strong>
+                </div>
+                <div class="info">
+                    <span>🌐</span>
+                    <small>Internet Status</small>
+                    <strong id="internet">Checking...</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="heading">
+            <div>
+                <p class="tag">TOOLBOX</p>
+                <h2>Explore Your Tools</h2>
+            </div>
+            <p>Everything you need in one place.</p>
+        </section>
+
+        <section class="tools">
+
+            <!-- Calculator -->
+            <div class="card">
+                <div class="tool-icon purple">＋</div>
+                <h3>Quick Calculator</h3>
+                <p>Perform basic mathematical calculations.</p>
+
+                <input type="text" id="calculation"
+                    placeholder="Example: 25 + 15 * 2">
+
+                <button onclick="calculate()">Calculate</button>
+                <div class="result" id="calcResult">Your answer will appear here.</div>
+            </div>
+
+            <!-- Text Converter -->
+            <div class="card">
+                <div class="tool-icon blue">Aa</div>
+                <h3>Text Converter</h3>
+                <p>Convert your text into different formats.</p>
+
+                <textarea id="textInput" placeholder="Enter your text..."></textarea>
+
+                <div class="buttons">
+                    <button onclick="convertText('upper')">UPPERCASE</button>
+                    <button onclick="convertText('lower')">lowercase</button>
+                    <button onclick="convertText('title')">Title Case</button>
+                </div>
+
+                <div class="result" id="textResult">Converted text appears here.</div>
+            </div>
+
+            <!-- Word Counter -->
+            <div class="card">
+                <div class="tool-icon orange">¶</div>
+                <h3>Word Counter</h3>
+                <p>Count words and characters instantly.</p>
+
+                <textarea id="countInput"
+                    placeholder="Start typing here..."
+                    oninput="countWords()"></textarea>
+
+                <div class="counter">
+                    <div>
+                        <strong id="words">0</strong>
+                        <small>Words</small>
+                    </div>
+                    <div>
+                        <strong id="characters">0</strong>
+                        <small>Characters</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Task Manager -->
+            <div class="card">
+                <div class="tool-icon green">✓</div>
+                <h3>Daily Task Manager</h3>
+                <p>Organize and manage your daily tasks.</p>
+
+                <div class="task-input">
+                    <input type="text" id="taskInput"
+                        placeholder="Enter a new task...">
+                    <button onclick="addTask()">Add</button>
+                </div>
+
+                <ul id="taskList">
+                    <li class="empty">Your tasks will appear here.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Made with HTML, CSS & JavaScript</p>
+            <p>My System Toolkit © 2026</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
